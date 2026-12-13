@@ -1,0 +1,1 @@
+import{n as e}from"./core.Cm1q3J3r.js";e(({signal:e})=>{let t=document.querySelector(`[data-compare]`);if(!t)return;let n=()=>t.parentElement.style.setProperty(`--split`,t.value+`%`);t.addEventListener(`input`,n,{signal:e}),n()});
